@@ -1,0 +1,164 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+  background: radial-gradient(900px 600px at 10% -10%, #ff71de 0%, transparent 60%),
+              radial-gradient(1000px 600px at 100% 100%, #75c5ff 0%, transparent 60%),
+              #ffffff;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1 {
+  background: linear-gradient(90deg, #f084a2, #c38fdb, #80acff);
+  color: white;
+  text-align: center;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  line-height: 3.5rem;
+  font-size: 2rem;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap; /* allow wrapping for mobile */
+}
+
+img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px;
+  margin-top: 55px;
+  border: 5px solid transparent;
+  transition: all ease-in-out 0.3s;
+  max-width: 30vw; /* scale down on small screens */
+}
+
+img:hover {
+  cursor: pointer;
+  border-color: black;
+  transform: scale(1.1);
+}
+
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-wrap: wrap;
+}
+p {
+  font-size: x-large;
+  margin: 10px 20px;
+}
+
+#user-score,
+#com-score {
+  font-size: 3rem;
+  margin: 10px;
+}
+
+.msg-container {
+  display: flex;
+  justify-content: center;
+  padding: 0 10px;
+}
+#msg {
+  background: black;
+  color: white;
+  font-size: 1.2rem;
+  display: inline-block;
+  padding: 0.8rem 1rem;
+  border-radius: 1rem;
+  margin-top: 20px;
+  text-align: center;
+  max-width: 90%;
+}
+
+.button-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+button {
+  margin-top: 20px;
+  background-color: brown;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* 📱 Responsive styles */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 3rem;
+   
+    margin-bottom: 80px;
+  }
+
+  img {
+    height: 80px;
+    width: 80px;
+    margin: 15px;
+    max-width: 40vw;
+  }
+
+  #user-score,
+  #com-score {
+    font-size: 2rem;
+  }
+
+  p {
+    font-size: large;
+    margin: 8px 10px;
+  }
+
+  #msg {
+    font-size: 1rem;
+    padding: 0.6rem 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+    line-height: 4rem;
+  }
+
+  img {
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    max-width: 45vw;
+    margin-top: 20px;
+  }
+
+  #user-score,
+  #com-score {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: medium;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+}
